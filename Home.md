@@ -1,13 +1,13 @@
 How to install LAMP - wiki!
 
-Step: 1 Update the System
+**Step: 1 Update the System**
 
 $  sudo apt-get update    # To update Packages and their Dependencies.
 $  sudo apt-get install apache2    # To install Apache Web Server
 $  sudo dpkg -l apache2    # To verify apache2 package is installed or not
 Now open the Web-Browser and enter “localhost” to check apache2 default page is showing or not.
 
-Step: 2 Install PHP Package
+**Step: 2 Install PHP Package**
 
 $  sudo apt-get install libapache2-mod-php php    # To install php package
 $  sudo dpkg -l php   # To check PHP package is installed or not
@@ -38,6 +38,15 @@ You can edit this page at any time by typing:
 $>sudo gedit /var/www/html/index.php
 
 Have fun creating your web pages!
+
+**Step: 3 Install Mysql Server Package**
+
+$  sudo apt-get install mysql-server    # To install mysql-server
+$  sudo dpkg -l mysql-server    # To check if mysql-server package is installed or not
+$  mysql -u root -p    # To login mysql-server as a user root
+  
+mysql> create database usersdb;   # To create a database
+mysql> show databases;   # To check our created database
 
 
 
